@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.game-board {
+    width: 40%;
+    height: 650px;
+    border: 2px solid #000;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.mage-box{
+    position: absolute;
+    bottom: 0;
+    width: 80px;
+    
+    animation: cereb-animation 3s infinite linear;
+}
+@keyframes cereb-animation{
+    from{right: -80px;}
+    to{right: 100%;}
+}
